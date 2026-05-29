@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="juros.css">
+    <title>O que é juros</title>
+</head>
+
+<body>
+
+    
+    <div class="topo">
+
+        <div class="titulo">
+            <h1><em>Calculadora</em></h1>
+        </div>
+
+        <header>
+            <nav>
+
+                <ul>
+
+                    <li><a href="#simples">Juros Simples</a></li>
+                    <li><a href="#compostos">Juros Compostos</a></li>
+
+                </ul>
+
+            </nav>
+        </header>
+
+    </div>
+
+    <hr>
+
+    <main>
+
+        <div class="introducao">
+
+            <p>
+                Juros são valores cobrados ou recebidos pelo uso do dinheiro durante um determinado tempo.
+                <br><br>
+
+                Eles aparecem em:
+                <br><br>
+
+                empréstimos <br>
+                financiamentos <br>
+                cartões de crédito <br>
+                investimentos <br>
+                poupança <br><br>
+
+                Exemplo: <br>
+
+                Se uma pessoa empresta R$1000 para outra, ela pode cobrar um valor extra pelo tempo que o dinheiro ficou
+                emprestado. Esse valor extra é chamado de juros.
+            </p>
+
+        </div>
+
+        <br>
+
+        <hr>
+
+       
+        <div class="juros-simples" id="simples">
+
+            <h2><em>O que é Juros Simples?</em></h2>
+
+            <p>
+                Nos juros simples, os juros são calculados somente sobre o valor inicial.
+                <br><br>
+
+                Ou seja:
+                <br><br>
+
+                o valor dos juros permanece igual em todos os períodos.
+            </p>
+
+            <div class="formula-simples">
+
+                <h2><u><em>Fórmula dos Juros Simples</em></u></h2>
+
+                <p>
+                    J = C ⋅ i ⋅ t
+                    <br><br>
+
+                    J = juros <br>
+                    C = capital <br>
+                    i = taxa <br>
+                    t = tempo
+                </p>
+
+            </div>
+
+            <div class="montante">
+
+                <h2>Fórmula do Montante</h2>
+
+                <p>M = C + J</p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="juros-compostos" id="compostos">
+
+            <h2><em>O que é Juros Compostos?</em></h2>
+
+            <p>
+                Nos juros compostos, os juros são calculados sobre o valor atualizado.
+                <br><br>
+
+                Ou seja:
+                <br><br>
+
+                os juros aumentam a cada período.
+                <br>
+
+                é conhecido como “juros sobre juros”.
+                <br><br>
+
+                É o tipo mais usado em:
+                <br><br>
+
+                bancos <br>
+                financiamentos <br>
+                cartões <br>
+                investimentos
+            </p>
+
+            <div class="formula-compostos">
+
+                <h2><em><u>Fórmula dos Juros Compostos</u></em></h2>
+
+                <p>
+                    M = C(1 + i)t
+                    <br><br>
+
+                    Onde:
+                    <br><br>
+
+                    M = montante <br>
+                    C = capital <br>
+                    i = taxa <br>
+                    t = tempo
+                </p>
+
+            </div>
+           <center> <button onclick="irPara()">
+                Acessar a calculadora
+            </button></center>
+        </div>
+
+        <script>
+            function irPara(){
+                window.location.href = "index.html";
+            }
+        </script>
+
+    </main>
+
+</body>
+
+</html>
