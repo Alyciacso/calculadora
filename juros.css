@@ -188,3 +188,60 @@ button{
     cursor: pointer;
     transition: 0.3s;
 }
+
+/* Celulares */
+@media (max-width: 600px) {
+
+    .topo {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .titulo h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .topo {
+        padding: 20px 30px;
+    }
+
+    .titulo h1 {
+        font-size: 40px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+}
